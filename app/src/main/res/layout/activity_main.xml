@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/txtDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:textSize="32sp"
+        android:padding="10dp"
+        android:gravity="end|center_vertical"
+        android:background="#EEEEEE" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- DIGITS (Left Side) -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:orientation="vertical">
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn1"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/_1"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn2"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/_2"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn3"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/_3"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn4"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/_4"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn5"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/_5"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn6"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/_6"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+            </LinearLayout>
+
+            <!-- Row 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn7"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/_7"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn8"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/_8"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn9"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/_9"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+            </LinearLayout>
+
+            <!-- Row 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnClear"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/clear"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn0"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/_0"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnEqual"
+                    style="@style/CalculatorButton"
+                    android:layout_margin="8dp"
+                    android:text="@string/equals"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Operators Column -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <Button
+                android:id="@+id/btnPlus"
+                style="@style/CalculatorButton"
+                android:layout_margin="8dp"
+                android:text="@string/addition"
+                android:layout_width="match_parent"
+                android:layout_weight="1"
+                android:layout_height="match_parent"/>
+            <Button
+                android:id="@+id/btnMinus"
+                style="@style/CalculatorButton"
+                android:layout_margin="8dp"
+                android:text="@string/subtraction"
+                android:layout_width="match_parent"
+                android:layout_weight="1"
+                android:layout_height="match_parent"/>
+            <Button
+                android:id="@+id/btnMul"
+                style="@style/CalculatorButton"
+                android:layout_margin="8dp"
+                android:text="@string/multiplication"
+                android:layout_width="match_parent"
+                android:layout_weight="1"
+                android:layout_height="match_parent"/>
+            <Button
+                android:id="@+id/btnDiv"
+                style="@style/CalculatorButton"
+                android:layout_margin="8dp"
+                android:text="@string/division"
+                android:layout_width="match_parent"
+                android:layout_weight="1"
+                android:layout_height="match_parent"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Toggle Button -->
+    <Button
+        android:id="@+id/btnToggleMode"
+        style="@style/HistoryButton"
+        android:layout_margin="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/advance_with_history"
+        android:padding="10dp"
+        android:layout_marginTop="20dp" />
+
+    <!-- History Text -->
+    <TextView
+        android:id="@+id/txtHistory"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="#DDDDDD"
+        android:padding="10dp"
+        android:textSize="18sp"
+        android:visibility="gone"
+        android:scrollbars="vertical"
+        android:maxLines="10"/>
+
+</LinearLayout>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+<!-- Base application theme -->
+<style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+    <item name="colorPrimary">#6200EE</item>
+    <item name="colorPrimaryDark">#3700B3</item>
+    <item name="colorAccent">#03DAC5</item>
+
+</style>
+
+<!-- Style for all calculator buttons -->
+<style name="CalculatorButton" parent="">
+    <item name="backgroundTint">@null</item>
+    <item name="android:background">@drawable/rounded_green_button</item>
+    <item name="android:textStyle">bold</item>
+    <item name="android:textSize">20sp</item>
+    <item name="android:padding">10dp</item>
+</style>
+
+<!-- Style for History button -->
+<style name="HistoryButton" parent="">
+    <item name="backgroundTint">@null</item>
+    <item name="android:background">@drawable/rounded_dark_green_button</item>
+    <item name="android:textStyle">bold</item>
+    <item name="android:textSize">20sp</item>
+    <item name="android:padding">10dp</item>
+</style>
+
+</resources>
